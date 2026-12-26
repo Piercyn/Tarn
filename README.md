@@ -34,9 +34,11 @@ Steam, Epic, Riot, GOG, Ubisoft Connect, EA app, Battle.net, Rockstar, Xbox and 
 in one library with covers. Anything else you add by hand.
 
 - Play opens the game itself. A platform that has to be running starts in the background where it allows that.
+- Start a game any way you like: from a website, its own launcher or your desktop. Tarn sees it is one of yours, counts the
+  hours and sets its crosshair, colors and resolution.
 - Tarn shows when a game is starting, running or closed, and tells you when it didn't open.
 - Discover searches everything you have and what you can join: Roblox experiences and their public servers, Minecraft and
-  FiveM servers, and your Steam and Epic games.
+  FiveM servers, and your Steam and Epic games. Look everywhere at once, or choose one platform at the top.
 - Playtime per game and per week, favorites, collections, and your own names and launch options.
 - Games with anti-cheat always start through their own launcher.
 - `Alt Space` opens the search from anywhere, and a controller works too.
@@ -64,7 +66,7 @@ outline, outer shape, brackets, glow and rotation, and see it on eight backgroun
   Windows color filter.
 - Your own colors come back when you turn it off, when you quit, and after a crash.
 
-![The Vibrance page, with and without the preset](https://github.com/Piercyn/Tarn/releases/latest/download/vibrance.jpg)
+![The Screen page: your colors with and without the preset](https://github.com/Piercyn/Tarn/releases/latest/download/vibrance.jpg)
 
 ## A sound for every key
 
@@ -117,8 +119,7 @@ takes some seconds, one of ten thousand about two minutes. Connecting a TIDAL ac
 
 | | |
 | --- | --- |
-| **Display** | Other resolutions and refresh rates, with a preview. A change you don't confirm goes back by itself. A game can have its own resolution, only while it is open. |
-| **Performance** | Live processor, graphics card, memory and network, and one sentence about what holds your PC back. |
+| **Resolution** | Other resolutions and refresh rates, with a preview. A change you don't confirm goes back by itself. A game can have its own resolution, only while it is open. |
 | **Themes** | Dark, light, or the same as Windows. |
 | **Languages** | English, Dutch, German, French and Spanish. It follows Windows, or choose one in Settings. |
 | **Backups** | One file, with a preview before you restore. |
@@ -132,7 +133,7 @@ takes some seconds, one of ten thousand about two minutes. Connecting a TIDAL ac
 | `Alt V` | Vibrance on or off |
 | `Ctrl Alt M` | Mute key and mouse sounds |
 | `Ctrl K` | Search and commands |
-| `Ctrl 1` to `Ctrl 9` | Go to a page |
+| `Ctrl 0` to `Ctrl 8` | Go to a page |
 | Arrow keys, `Enter`, `F` | Choose, play, favorite |
 | `/` | Search your games |
 | `R` | A random game |
