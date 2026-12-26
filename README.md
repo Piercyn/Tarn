@@ -39,9 +39,11 @@ in one library with covers. Anything else you add by hand.
 - Tarn shows when a game is starting, running or closed, and tells you when it didn't open.
 - Discover searches everything you have and what you can join: Roblox experiences and their public servers, Minecraft and
   FiveM servers, and your Steam and Epic games. Look everywhere at once, or choose one platform at the top.
-- Playtime per game and per week, favorites, collections, and your own names and launch options.
+- One click shows everything about a game beside your library: hours, its crosshair, colors and resolution, collections, your own
+  name and cover. A double click plays it.
 - Games with anti-cheat always start through their own launcher.
-- `Alt Space` opens the search from anywhere, and a controller works too.
+- `Alt Space` opens the search from anywhere. It finds games, songs, playlists and pages, also with a wrong letter in it. A
+  controller works too.
 
 ![Games in the light theme](https://github.com/Piercyn/Tarn/releases/latest/download/games.jpg)
 
@@ -51,7 +53,8 @@ in one library with covers. Anything else you add by hand.
 outline, outer shape, brackets, glow and rotation, and see it on eight backgrounds, up to 8 times larger.
 
 - Set one per game. It appears when the game starts.
-- Share a design as a short code, or let Tarn make one up.
+- Paste a crosshair code from Counter-Strike 2 or Valorant, share your own design as a short code, or let Tarn make one up.
+- Every change can be undone with `Ctrl Z`.
 - It is an ordinary Windows overlay. Clicks go through it and nothing is injected into a game.
 - It stays out of screenshots, recordings and streams made with Windows, always. A capture card, a camera or a recorder with
   its own method can still show it.
@@ -83,9 +86,11 @@ Sonic Studio gives your keyboard and mouse a sound of their own, in every progra
 
 ## Music without another program
 
-Search the official catalog, YouTube and SoundCloud at once. The best match is prepared while you look, so it usually starts right
-away.
+Start with what is popular now, in nine kinds of music, or search the official catalog, YouTube and SoundCloud at once. The best
+match is prepared while you look, so it usually starts right away.
 
+- When your queue ends, Tarn goes on with similar songs. You see which ones, and you can switch it off.
+- Search an artist and their best known songs stand together.
 - A small player floats on your screen while Tarn is out of sight. Drag it to any spot, also on another screen.
 - Lyrics that follow the song, large or in a corner, and only when they really belong to it.
 - Your playlists beside the music, each with its own cover, and thousands of songs in one list without a stutter.
@@ -129,11 +134,12 @@ takes some seconds, one of ten thousand about two minutes. Connecting a TIDAL ac
 | Key | |
 | --- | --- |
 | `Alt Space` | Open the search from anywhere |
-| `Alt C`, `Alt ]` | Crosshair on or off, next crosshair |
-| `Alt V` | Vibrance on or off |
+| `Alt C`, `Alt ]` | Crosshair on or off, next crosshair (choose your own keys in Settings) |
+| `Alt V` | Vibrance on or off (the same) |
 | `Ctrl Alt M` | Mute key and mouse sounds |
 | `Ctrl K` | Search and commands |
 | `Ctrl 0` to `Ctrl 8` | Go to a page |
+| `Alt` with left | Back to the page before |
 | Arrow keys, `Enter`, `F` | Choose, play, favorite |
 | `/` | Search your games |
 | `R` | A random game |
@@ -184,6 +190,7 @@ during a game.
 | Games, players and servers from Roblox, the Steam store and Cfx.re (FiveM) | You search in Discover or open one of their pages |
 | The Minecraft servers you saved, to see who is online | You open their list |
 | Songs from iTunes Search, and from YouTube and SoundCloud through [yt-dlp](https://github.com/yt-dlp/yt-dlp) | You search or play music |
+| Charts, artists and similar songs from Deezer | You open the Music page, search it, or a queue is about to end |
 | Playlists from Spotify, Deezer, TIDAL, YouTube and SoundCloud | You import or sync one |
 | Lyrics from lrclib.net | You open lyrics |
 | New versions from GitHub | At startup and every 10 minutes |
