@@ -82,7 +82,7 @@ Sonic Studio gives your keyboard and mouse a sound of their own, in every progra
 - Make, import and export packs. Packs made for Mechvibes can be imported too.
 - Tarn only hears that a key moved. What you type is not saved or sent, and nothing is held back or changed.
 
-![Sonic Studio: a keyboard with four keys selected and your own sounds next to it](https://github.com/Piercyn/Tarn/releases/latest/download/sonic.jpg)
+![Sonic Studio: a keyboard with four keys selected and your own sounds under it](https://github.com/Piercyn/Tarn/releases/latest/download/sonic.jpg)
 
 ## Music without another program
 
