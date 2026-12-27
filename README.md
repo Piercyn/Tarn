@@ -91,7 +91,9 @@ match is prepared while you look, so it usually starts right away.
 
 - When your queue ends, Tarn goes on with similar songs. You see which ones, and you can switch it off.
 - Search an artist and their best known songs stand together.
-- Minimize Tarn while music plays and a small player appears at the top of the screen, also over games. Drag it to any spot, also on another screen. Screenshots and streams don't show it.
+- Minimize Tarn while music plays and a small player appears at the top of the screen, also over games. Drag it to any spot, also on another screen. Screenshots, streams and screen sharing don't show it, unless you switch that on in Settings.
+- The line that is being sung stands under the small player and lights up word by word, with a little wave. Many songs have a time for every word; for the others Tarn divides the line by the length of its words. No lyrics with times, no line.
+- Play, pause, next, previous, volume and like have shortcuts that work in games, also with the window closed.
 - Lyrics that follow the song, large or in a corner, and only when they really belong to it.
 - Your playlists beside the music, each with its own cover, and thousands of songs in one list without a stutter.
 - Search and sort inside a list. A search for music finds your own songs too.
@@ -136,6 +138,11 @@ takes some seconds, one of ten thousand about two minutes. Connecting a TIDAL ac
 | `Alt Space` | Open the search from anywhere |
 | `Alt C`, `Alt ]` | Crosshair on or off, next crosshair (choose your own keys in Settings) |
 | `Alt V` | Vibrance on or off (the same) |
+| `Ctrl Alt P` | Play or pause music (every shortcut for music can be changed too) |
+| `Ctrl Alt ←` `→` | Previous or next song |
+| `Ctrl Alt ↑` `↓` | Music louder or softer |
+| `Ctrl Alt H` | Like the current song |
+| `Ctrl Alt K` | Lyrics under the small player on or off |
 | `Ctrl Alt M` | Mute key and mouse sounds |
 | `Ctrl K` | Search and commands |
 | `Ctrl 0` to `Ctrl 8` | Go to a page |
