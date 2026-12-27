@@ -15,7 +15,7 @@ Free · Windows 10 and 11 · one file of 14 MB · no installer, no account, no t
 
 </div>
 
-![Home: the last game you played, your library, and switches for crosshair, vibrance and key sounds](https://github.com/Piercyn/Tarn/releases/latest/download/home.jpg)
+![Home: the last game you played, your library, and switches for the crosshair, the screen colors and key sounds](https://github.com/Piercyn/Tarn/releases/latest/download/home.jpg)
 
 ## Gone while you play
 
@@ -49,7 +49,7 @@ in one library with covers. Anything else you add by hand.
 
 ## A crosshair you can really adjust
 
-184 to start from: small and thin like most professionals play, sights, neon, fades and pixel art. Change the lines, colors, dot,
+184 to start from, sorted by kind: small and thin like most professionals play, sights, neon, fades and pixel art. Change the lines, colors, dot,
 outline, outer shape, brackets, glow and rotation, and see it on eight backgrounds, up to 8 times larger.
 
 - Set one per game. It appears when the game starts.
@@ -63,7 +63,8 @@ outline, outer shape, brackets, glow and rotation, and see it on eight backgroun
 
 ## Better colors, only when you want them
 
-31 presets and your own, with saturation, contrast, brightness, gamma, warmth and lighter shadows. Per game if you like.
+31 presets and your own, with saturation, contrast, brightness, gamma, warmth and lighter shadows. Per game if you like, and
+shown on the games you played last.
 
 - On AMD it uses the graphics driver, so it costs no frames and works in exclusive full screen. On other cards it uses the
   Windows color filter.
@@ -78,11 +79,11 @@ Sonic Studio gives your keyboard and mouse a sound of their own, in every progra
 - 12 sound packs for the keyboard and 7 for the mouse, from a deep thock to a silent mouse. All of them are recordings of
   real keyboards and mice, and a keyboard never plays the same recording twice in a row.
 - Keys sound from their own place, left to right, and fast typing stays clear.
-- Give any key its own sound: add a WAV, MP3, OGG, FLAC or M4A file, cut out the part you want and drag it onto the key.
+- Choose a sound and you are done. Or give any key its own: add a WAV, MP3, OGG, FLAC or M4A file, cut out the part you want and drag it onto the key.
 - Make, import and export packs. Packs made for Mechvibes can be imported too.
 - Tarn only hears that a key moved. What you type is not saved or sent, and nothing is held back or changed.
 
-![Sonic Studio: a keyboard with four keys selected and the sound packs under it](https://github.com/Piercyn/Tarn/releases/latest/download/sonic.jpg)
+![Sonic Studio: twelve keyboard sounds to choose from](https://github.com/Piercyn/Tarn/releases/latest/download/sonic.jpg)
 
 ## Music without another program
 
@@ -128,7 +129,7 @@ takes some seconds, one of ten thousand about two minutes. Connecting a TIDAL ac
 | | |
 | --- | --- |
 | **Resolution** | Stretched without coarse pixels: sizes such as 1440 × 1080 use every line of your screen, and with an AMD card Tarn adds them to the driver itself. Other resolutions and refresh rates too, with a preview. A change you don't confirm goes back by itself. A game can have its own resolution, only while it is open. |
-| **Themes** | Dark, light, or the same as Windows. |
+| **Themes** | Dark, light, or the same as Windows, with a tint of your choice or only black and white. |
 | **Languages** | Thirteen: English, Dutch, German, French, Spanish, Italian, Portuguese (Brazil), Polish, Turkish, Russian, Japanese, Korean and Chinese (simplified). It starts in English; choose another in Settings, or let it follow Windows. |
 | **Backups** | One file, with a preview before you restore. |
 
