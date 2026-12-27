@@ -126,7 +126,7 @@ takes some seconds, one of ten thousand about two minutes. Connecting a TIDAL ac
 | --- | --- |
 | **Resolution** | Other resolutions and refresh rates, with a preview. A change you don't confirm goes back by itself. A game can have its own resolution, only while it is open. |
 | **Themes** | Dark, light, or the same as Windows. |
-| **Languages** | English, Dutch, German, French and Spanish. It follows Windows, or choose one in Settings. |
+| **Languages** | Thirteen: English, Dutch, German, French, Spanish, Italian, Portuguese (Brazil), Polish, Turkish, Russian, Japanese, Korean and Chinese (simplified). It starts in English; choose another in Settings, or let it follow Windows. |
 | **Backups** | One file, with a preview before you restore. |
 
 ## Shortcuts
