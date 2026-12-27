@@ -75,14 +75,14 @@ outline, outer shape, brackets, glow and rotation, and see it on eight backgroun
 
 Sonic Studio gives your keyboard and mouse a sound of their own, in every program and in games. It is off until you turn it on.
 
-- 18 sound packs for the keyboard and 8 for the mouse. Most are recordings of real keyboards and mice: creamy, thocky, clicky,
-  tactile, a laptop and more. Every key has several takes, so no two presses in a row sound exactly alike.
+- 12 sound packs for the keyboard and 7 for the mouse, from a deep thock to a silent mouse. All of them are recordings of
+  real keyboards and mice, and a keyboard never plays the same recording twice in a row.
 - Keys sound from their own place, left to right, and fast typing stays clear.
 - Give any key its own sound: add a WAV, MP3, OGG, FLAC or M4A file, cut out the part you want and drag it onto the key.
 - Make, import and export packs. Packs made for Mechvibes can be imported too.
 - Tarn only hears that a key moved. What you type is not saved or sent, and nothing is held back or changed.
 
-![Sonic Studio: a keyboard with four keys selected and your own sounds under it](https://github.com/Piercyn/Tarn/releases/latest/download/sonic.jpg)
+![Sonic Studio: a keyboard with four keys selected and the sound packs under it](https://github.com/Piercyn/Tarn/releases/latest/download/sonic.jpg)
 
 ## Music without another program
 
@@ -216,7 +216,8 @@ artwork of games belong to their owners. Tarn is not affiliated with Valve, Epic
 Deezer, TIDAL, YouTube, SoundCloud, Mechvibes or any other platform it works with. Sound files are read with
 [Symphonia](https://github.com/pdeljanov/Symphonia), under the MPL-2.0 license.
 
-The recorded keyboards in Sonic Studio are by Hai Nguyen, from [Mechvibes](https://github.com/hainguyents13/mechvibes), under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); Tarn cut them up and evened them out. The mice are recordings from
-Freesound in the public domain (CC0) by [Katsuhira](https://freesound.org/s/555394/), [OwlStorm](https://freesound.org/s/320146/)
-and [Breviceps](https://freesound.org/s/447938/).
+The sounds in Sonic Studio are recordings that others share for free. Premium Mechanical, Deep Thock, Crisp Mechanical and
+Custom Gaming Keyboard are by Hai Nguyen, from [Mechvibes](https://github.com/hainguyents13/mechvibes), and the space bar of
+Laptop is by [BockelSound](https://freesound.org/s/489383/), all under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/);
+Tarn cut them up and evened them out. All others are in the public domain (CC0), by Techrul, aliyahb, Sadiquecat, Mediasaur,
+Reina0613, grcekh, robni7, el_boss, kijjaz, Katsuhira, OwlStorm, Breviceps, florianreichelt and 1j01.
