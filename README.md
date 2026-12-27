@@ -91,7 +91,7 @@ match is prepared while you look, so it usually starts right away.
 
 - When your queue ends, Tarn goes on with similar songs. You see which ones, and you can switch it off.
 - Search an artist and their best known songs stand together.
-- A small player floats on your screen while Tarn is out of sight. Drag it to any spot, also on another screen.
+- Minimize Tarn while music plays and a small player appears at the top of the screen, also over games. Drag it to any spot, also on another screen. Screenshots and streams don't show it.
 - Lyrics that follow the song, large or in a corner, and only when they really belong to it.
 - Your playlists beside the music, each with its own cover, and thousands of songs in one list without a stutter.
 - Search and sort inside a list. A search for music finds your own songs too.
@@ -124,7 +124,7 @@ takes some seconds, one of ten thousand about two minutes. Connecting a TIDAL ac
 
 | | |
 | --- | --- |
-| **Resolution** | Other resolutions and refresh rates, with a preview. A change you don't confirm goes back by itself. A game can have its own resolution, only while it is open. |
+| **Resolution** | Stretched without coarse pixels: sizes such as 1440 × 1080 use every line of your screen, and with an AMD card Tarn adds them to the driver itself. Other resolutions and refresh rates too, with a preview. A change you don't confirm goes back by itself. A game can have its own resolution, only while it is open. |
 | **Themes** | Dark, light, or the same as Windows. |
 | **Languages** | Thirteen: English, Dutch, German, French, Spanish, Italian, Portuguese (Brazil), Polish, Turkish, Russian, Japanese, Korean and Chinese (simplified). It starts in English; choose another in Settings, or let it follow Windows. |
 | **Backups** | One file, with a preview before you restore. |
@@ -170,6 +170,10 @@ sure you have the real file, compare it with the SHA-256 in the [release notes](
 ```powershell
 Get-FileHash .\Tarn.exe -Algorithm SHA256
 ```
+
+If **Smart App Control** is on, Windows can refuse Tarn without a button to go on. It does that with apps that have no paid
+signature and that few people have opened yet, and it knows no exceptions for a single app. An update that Windows refuses is
+never put in place: the version you have keeps working.
 
 </details>
 
