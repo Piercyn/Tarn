@@ -88,16 +88,17 @@ Sonic Studio gives your keyboard and mouse a sound of their own, in every progra
 ## Clips of your best moments
 
 Tarn keeps the last seconds of your game in memory. Press `Alt X` and they are a video on your PC. It is off until you turn it on,
-and you choose for each game whether it is recorded.
+and you choose for each game whether it is recorded. Choose **Desktop too** and your screen is recorded while no game runs.
 
 - 15 seconds to 2 minutes, in 720p, 1080p or 1440p, with 30 or 60 frames per second. The video chip of your graphics card does the work.
 - Autoclip makes a clip by itself after a kill in Counter-Strike 2, Dota 2 and League of Legends. Those games tell it themselves, in
   the way their makers provide for it. For Counter-Strike 2 and Dota 2 that takes one small file in the folder of the game.
 - For other games you type words, such as `you killed`, and Tarn makes a clip when they appear on the screen.
-- You hear only the game. Your music and your friends are in it when you choose all sound. Your microphone is never recorded.
+- You hear only the game. Your music and your friends are in it when you choose all sound, and always in a clip of the desktop. Your
+  microphone is never recorded.
 - **Copy for Discord** makes a clip small enough to send for free.
 - Nothing is put inside a game, and nothing leaves your PC.
-- It takes memory while you play: about 110 MB with the normal settings, and more for longer or larger clips.
+- It takes memory while it records: about 110 MB with the normal settings, and more for longer or larger clips.
 
 ![The Clips page: saved clips with a picture, and the length, quality and sound beside them](https://github.com/Piercyn/Tarn/releases/latest/download/clips.jpg)
 
@@ -155,7 +156,7 @@ takes some seconds, one of ten thousand about two minutes. Connecting a TIDAL ac
 | `Alt Space` | Open the search from anywhere |
 | `Alt C`, `Alt ]` | Crosshair on or off, next crosshair (choose your own keys in Settings) |
 | `Alt V` | Vibrance on or off (the same) |
-| `Alt X` | Save the last seconds of your game, while clips are on (the same) |
+| `Alt X` | Save the last seconds of your game or desktop, while clips are on (the same) |
 | `Ctrl Alt P` | Play or pause music (every shortcut for music can be changed too) |
 | `Ctrl Alt ←` `→` | Previous or next song |
 | `Ctrl Alt ↑` `↓` | Music louder or softer |
