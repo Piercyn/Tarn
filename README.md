@@ -4,7 +4,7 @@
 
 # Tarn
 
-**Your games, your crosshair, your colors and your music in one app.**<br>
+**Your games, your crosshair, your clips and your music in one app.**<br>
 Start a game and the window is gone. Only a tray icon stays.
 
 ### [Download Tarn for Windows](https://github.com/Piercyn/Tarn/releases/latest/download/Tarn.exe)
@@ -85,6 +85,22 @@ Sonic Studio gives your keyboard and mouse a sound of their own, in every progra
 
 ![Sonic Studio: twelve keyboard sounds to choose from](https://github.com/Piercyn/Tarn/releases/latest/download/sonic.jpg)
 
+## Clips of your best moments
+
+Tarn keeps the last seconds of your game in memory. Press `Alt X` and they are a video on your PC. It is off until you turn it on,
+and you choose for each game whether it is recorded.
+
+- 15 seconds to 2 minutes, in 720p, 1080p or 1440p, with 30 or 60 frames per second. The video chip of your graphics card does the work.
+- Autoclip makes a clip by itself after a kill in Counter-Strike 2, Dota 2 and League of Legends. Those games tell it themselves, in
+  the way their makers provide for it. For Counter-Strike 2 and Dota 2 that takes one small file in the folder of the game.
+- For other games you type words, such as `you killed`, and Tarn makes a clip when they appear on the screen.
+- You hear only the game. Your music and your friends are in it when you choose all sound. Your microphone is never recorded.
+- **Copy for Discord** makes a clip small enough to send for free.
+- Nothing is put inside a game, and nothing leaves your PC.
+- It takes memory while you play: about 110 MB with the normal settings, and more for longer or larger clips.
+
+![The Clips page: saved clips with a picture, and the length, quality and sound beside them](https://github.com/Piercyn/Tarn/releases/latest/download/clips.jpg)
+
 ## Music without another program
 
 Start with what is popular now, in nine kinds of music, or search the official catalog, YouTube and SoundCloud at once. The best
@@ -93,8 +109,7 @@ match is prepared while you look, so it usually starts right away.
 - When your queue ends, Tarn goes on with similar songs. You see which ones, and you can switch it off.
 - Search an artist and their best known songs stand together.
 - Minimize Tarn while music plays and a small player appears at the top of the screen, also over games. Drag it to any spot, also on another screen. Screenshots, streams and screen sharing don't show it, unless you switch that on in Settings.
-- The line that is being sung stands under the small player and lights up word by word. The word that is sung comes forward a little and glows, longer for a long tone. Many songs have a time for every word; for the others Tarn divides the line by the length of its words. No lyrics with times, no line.
-- When someone talks in Discord, TeamSpeak, Mumble or Zoom, the music gets softer by itself and comes back when it is quiet. Tarn only reads the level meter of Windows, it doesn't listen along.
+- Press `Ctrl Alt K` and the line that is being sung stands under the small player and lights up word by word. It is off until you ask for it. The word that is sung comes forward a little and glows, longer for a long tone. Many songs have a time for every word; for the others Tarn divides the line by the length of its words. No lyrics with times, no line.
 - Play, pause, next, previous, volume and like have shortcuts that work in games, also with the window closed.
 - Lyrics that follow the song, large or in a corner, and only when they really belong to it.
 - Your playlists beside the music, each with its own cover, and thousands of songs in one list without a stutter.
@@ -129,7 +144,7 @@ takes some seconds, one of ten thousand about two minutes. Connecting a TIDAL ac
 | | |
 | --- | --- |
 | **Resolution** | Stretched without coarse pixels: sizes such as 1440 × 1080 use every line of your screen, and with an AMD card Tarn adds them to the driver itself. Other resolutions and refresh rates too, with a preview. A change you don't confirm goes back by itself. A game can have its own resolution, only while it is open. |
-| **Themes** | Dark, light, or the same as Windows, with a tint of your choice or only black and white. |
+| **Your colors** | Dark, light, or the same as Windows. 34 color schemes for the whole window, such as Midnight, Sakura and Synthwave, 10 accents, or your own two colors. Text stays easy to read with each of them. |
 | **Languages** | Thirteen: English, Dutch, German, French, Spanish, Italian, Portuguese (Brazil), Polish, Turkish, Russian, Japanese, Korean and Chinese (simplified). It starts in English; choose another in Settings, or let it follow Windows. |
 | **Backups** | One file, with a preview before you restore. |
 
@@ -140,6 +155,7 @@ takes some seconds, one of ten thousand about two minutes. Connecting a TIDAL ac
 | `Alt Space` | Open the search from anywhere |
 | `Alt C`, `Alt ]` | Crosshair on or off, next crosshair (choose your own keys in Settings) |
 | `Alt V` | Vibrance on or off (the same) |
+| `Alt X` | Save the last seconds of your game, while clips are on (the same) |
 | `Ctrl Alt P` | Play or pause music (every shortcut for music can be changed too) |
 | `Ctrl Alt ←` `→` | Previous or next song |
 | `Ctrl Alt ↑` `↓` | Music louder or softer |
